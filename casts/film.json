@@ -1,0 +1,10 @@
+[
+  {"preset": "suit", "label": "The suit"},
+  {"preset": "boss", "label": "The boss"},
+  {"preset": "mechanic", "label": "The mechanic"},
+  {"preset": "soldier", "label": "The soldier"},
+  {"preset": "engineer", "label": "The engineer"},
+  {"preset": "designer", "label": "The designer"},
+  {"preset": "suit", "label": "A reporter", "pose": "walk", "coat": [0.22, 0.20, 0.17], "tie": [0.05, 0.08, 0.20],
+   "hair": [0.20, 0.12, 0.05], "hair_style": "swept", "seed": 31}
+]
